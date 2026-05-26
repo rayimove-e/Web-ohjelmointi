@@ -1,0 +1,50 @@
+[
+	{
+		"id": 1,
+		"name": "Samsung Galaxy S20+",
+		"desc": "Samsung ei petä - S22 on tehokas ja tyylikäs puhelin, mutta kyllä kallis",
+		"details": "Hyvä kunto, tosi monipuolinen, mutta akku ei enää parhaimmillaan. Mukana alkuperäinen laturi.",
+		"pic": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Samsung_Galaxy_S20_Plus.jpg",
+		"price": 399
+	},
+	{
+		"id": 2,
+		"name": "Iphone 14 Pro Max",
+		"desc": "Kallis puhelin, brändi ja statuksen symboli, ei mitään järkeä ostaa",
+		"details": "Käytetty, hyvä kamera, laturi mukana, mutta face ID ei enää toimi.",
+		"pic": "https://live.staticflickr.com/5589/15291191306_283912f83c_h.jpg",
+		"price": 699
+	},
+	{
+		"id": 3,
+		"name": "Xiaomi Poco F4",
+		"desc": "Paras optio pelaajille, oma suosikki",
+		"details": "Uusi, tehokas, mutta ei enää myynnissä, koska yksinkertaisesti liian hyvä.",
+		"pic": null,
+		"price": 444
+	},
+	{
+		"id": 4,
+		"name": "OnePlus 12 Pro",
+		"desc": "Tehokas, kallis, mutta kyllä järkevän hintainen vaihtoehto iPhonelle",
+		"details": "Käytetty, hyvä hinta, kaikki toimii, mutta ei enää tuettu päivityksillä.",
+		"pic": "https://live.staticflickr.com/974/41488474334_e78648b095_c.jpg",
+		"price": 555
+	},
+	{
+		"id": 5,
+		"name": "Huawei Honor Magic8",
+		"desc": "Ihan perus, perusihmisten valinta, ole samalla aaltopituudella tavallisten ihmisten kanssa",
+		"details": "Kaikki on toimii, mutta kaikki on ihan perus ja tylsää, ei mitään erikoista.",
+		"pic": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Huawei_Honor_3C_front.JPG",
+		"price": 300
+	},
+	{
+		"id": 6,
+		"name": "Nokia 3310",
+		"desc": "Legendinen puhelin, joka ei koskaan hajoa, mutta ei myöskään tee mitään kuin oma tarkoitus on. Osta ehdottomasti!",
+		"details": "Ihan mytinomainen, ei koskaan hajoa, mutta ei myöskään tee mitään kuin soittaa ja lähettää tekstareita. Akku kestää vuoseja.",
+		"pic": "https://live.staticflickr.com/1124/763025390_4719d32de0_k.jpg",
+		"price": 40
+	}
+]
